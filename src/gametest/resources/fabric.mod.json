@@ -11,6 +11,7 @@
       "de.michiruf.allayfollowalways.MessagesGameTest",
       "de.michiruf.allayfollowalways.BehaviourGameTest",
       "de.michiruf.allayfollowalways.TeleportCrossDimensionsTest",
+      "de.michiruf.allayfollowalways.NoteblockGameTest",
       "de.michiruf.allayfollowalways.AllayFollowAlwaysGameTest"
     ]
   }
