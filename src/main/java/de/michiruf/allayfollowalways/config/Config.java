@@ -20,6 +20,7 @@ public class Config {
     public boolean avoidTeleportingIntoLava = true;
     public boolean avoidTeleportingIntoWalls = true;
     public boolean keepNoteblockInHearingRange = true;
+    public double noteblockHearingRange = 16;
 
     /*
      * Leash section

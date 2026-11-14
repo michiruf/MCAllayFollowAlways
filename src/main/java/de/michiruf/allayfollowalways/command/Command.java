@@ -70,6 +70,9 @@ public class Command {
         registerConfigCommandBool(afaNode, "keepNoteblockInHearingRange",
                 AllayFollowAlwaysMod.CONFIG::keepNoteblockInHearingRange,
                 AllayFollowAlwaysMod.CONFIG::keepNoteblockInHearingRange);
+        registerConfigCommandDouble(afaNode, "noteblockHearingRange",
+                AllayFollowAlwaysMod.CONFIG::noteblockHearingRange,
+                AllayFollowAlwaysMod.CONFIG::noteblockHearingRange);
         registerConfigCommandEnum(afaNode, "playerLeashMode", LeashMode.class,
                 AllayFollowAlwaysMod.CONFIG::playerLeashMode,
                 AllayFollowAlwaysMod.CONFIG::playerLeashMode);

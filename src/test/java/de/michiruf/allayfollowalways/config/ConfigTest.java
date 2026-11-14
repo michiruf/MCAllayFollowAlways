@@ -23,6 +23,7 @@ public class ConfigTest {
         assertTrue(config.avoidTeleportingIntoLava);
         assertTrue(config.avoidTeleportingIntoWalls);
         assertTrue(config.keepNoteblockInHearingRange);
+        assertEquals(16, config.noteblockHearingRange);
 
         // Leash defaults
         assertEquals(LeashMode.NONE, config.playerLeashMode);

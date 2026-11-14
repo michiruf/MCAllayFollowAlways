@@ -148,6 +148,15 @@ public class ConfigWrapper {
         save();
     }
 
+    public double noteblockHearingRange() {
+        return config.noteblockHearingRange;
+    }
+
+    public void noteblockHearingRange(double noteblockHearingRange) {
+        config.noteblockHearingRange = noteblockHearingRange;
+        save();
+    }
+
     public LeashMode playerLeashMode() {
         return config.playerLeashMode;
     }

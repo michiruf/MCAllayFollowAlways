@@ -16,11 +16,6 @@ import net.minecraft.world.level.block.Blocks;
  */
 public class AllayNoteblockBehaviour {
 
-    /**
-     * See vanilla Allay.VibrationUser.getListenerRadius()
-     */
-    public static final double HEARING_RANGE = 16;
-
     public static boolean shouldKeepLikedNoteblock(LivingEntity entity) {
         if (!AllayFollowAlwaysMod.CONFIG.keepNoteblockInHearingRange())
             return false;
@@ -41,6 +36,6 @@ public class AllayNoteblockBehaviour {
         if (!level.getBlockState(pos).is(Blocks.NOTE_BLOCK))
             return false;
 
-        return pos.closerToCenterThan(entity.position(), HEARING_RANGE);
+        return pos.closerToCenterThan(entity.position(), AllayFollowAlwaysMod.CONFIG.noteblockHearingRange());
     }
 }

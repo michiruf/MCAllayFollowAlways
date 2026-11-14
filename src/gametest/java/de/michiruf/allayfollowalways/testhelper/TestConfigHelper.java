@@ -21,6 +21,7 @@ public class TestConfigHelper {
         AllayFollowAlwaysMod.CONFIG.avoidTeleportingIntoLava(false);
         AllayFollowAlwaysMod.CONFIG.avoidTeleportingIntoWalls(false);
         AllayFollowAlwaysMod.CONFIG.keepNoteblockInHearingRange(true);
+        AllayFollowAlwaysMod.CONFIG.noteblockHearingRange(16);
         AllayFollowAlwaysMod.CONFIG.playerLeashMode(LeashMode.NONE);
         AllayFollowAlwaysMod.CONFIG.generalLeashMode(LeashMode.DIRECTIONAL_SLOW_DOWN);
         AllayFollowAlwaysMod.CONFIG.leashSlowDownDistanceStart(6);
