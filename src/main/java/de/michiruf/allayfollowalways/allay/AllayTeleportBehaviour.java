@@ -2,6 +2,7 @@ package de.michiruf.allayfollowalways.allay;
 
 import de.michiruf.allayfollowalways.AllayFollowAlwaysMod;
 import de.michiruf.allayfollowalways.config.LogLevel;
+import de.michiruf.allayfollowalways.helper.EntityHelper;
 import de.michiruf.allayfollowalways.helper.WorldComparator;
 import de.michiruf.allayfollowalways.helper.Teleport;
 import net.minecraft.server.level.ServerPlayer;
@@ -32,8 +33,20 @@ public class AllayTeleportBehaviour {
         if (AllayFollowAlwaysMod.CONFIG.considerEntityTeleportationCooldown())
             allay.setPortalCooldown();
 
-        AllayFollowAlwaysMod.LOGGER.teleport(LogLevel.INFO, "Teleporting allay {} to player {} at {}",
-                allay.getStringUUID(), player.getName().getString(), player.blockPosition());
+        AllayFollowAlwaysMod.LOGGER.teleport(LogLevel.INFO,
+                "Teleporting allay {} from {} in {} to player {} at {} in {} (distance: {}, holding: {}, liked noteblock: {}, noteblock cooldown: {})",
+                allay.getStringUUID(),
+                allay.blockPosition(),
+                EntityHelper.getLevel(allay).dimension(),
+                player.getName().getString(),
+                player.blockPosition(),
+                EntityHelper.getLevel(player).dimension(),
+                WorldComparator.equals(allay, player)
+                        ? String.format("%.1f", allay.position().distanceTo(player.position()))
+                        : "cross-dimension",
+                allay.getMainHandItem(),
+                allay.getBrain().getMemory(MemoryModuleType.LIKED_NOTEBLOCK_POSITION).map(Object::toString).orElse("none"),
+                allay.getBrain().getMemory(MemoryModuleType.LIKED_NOTEBLOCK_COOLDOWN_TICKS).map(Object::toString).orElse("none"));
 
         // Use fabrics teleport, since it should be capable of teleporting easily through dimensions
         Teleport.teleport(allay, player);
