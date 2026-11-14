@@ -92,6 +92,15 @@ If set, the allay will not teleport to a player that inside a wall.
 ```
 
 ---
+If set, the allay will keep its liked noteblock while it is in hearing range (16 blocks) of it.
+Vanilla forgets the noteblock when the allay did not hear it for 30 seconds, which would cause allays used in noteblock
+farms to teleport to the player occasionally.
+`keepNoteblockInHearingRange` defaults to `true`.
+```
+/allayfollowalways keepNoteblockInHearingRange [boolean]
+```
+
+---
 The player leash mode configures how the allay will behave:
 
 * `NONE` - vanilla behaviour

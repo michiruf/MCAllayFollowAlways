@@ -67,6 +67,9 @@ public class Command {
         registerConfigCommandBool(afaNode, "avoidTeleportingIntoWalls",
                 AllayFollowAlwaysMod.CONFIG::avoidTeleportingIntoWalls,
                 AllayFollowAlwaysMod.CONFIG::avoidTeleportingIntoWalls);
+        registerConfigCommandBool(afaNode, "keepNoteblockInHearingRange",
+                AllayFollowAlwaysMod.CONFIG::keepNoteblockInHearingRange,
+                AllayFollowAlwaysMod.CONFIG::keepNoteblockInHearingRange);
         registerConfigCommandEnum(afaNode, "playerLeashMode", LeashMode.class,
                 AllayFollowAlwaysMod.CONFIG::playerLeashMode,
                 AllayFollowAlwaysMod.CONFIG::playerLeashMode);

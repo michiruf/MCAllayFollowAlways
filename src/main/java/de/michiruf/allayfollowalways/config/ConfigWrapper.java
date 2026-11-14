@@ -139,6 +139,15 @@ public class ConfigWrapper {
         save();
     }
 
+    public boolean keepNoteblockInHearingRange() {
+        return config.keepNoteblockInHearingRange;
+    }
+
+    public void keepNoteblockInHearingRange(boolean keepNoteblockInHearingRange) {
+        config.keepNoteblockInHearingRange = keepNoteblockInHearingRange;
+        save();
+    }
+
     public LeashMode playerLeashMode() {
         return config.playerLeashMode;
     }

@@ -19,6 +19,7 @@ public class Config {
     public boolean avoidTeleportingIntoWater = true;
     public boolean avoidTeleportingIntoLava = true;
     public boolean avoidTeleportingIntoWalls = true;
+    public boolean keepNoteblockInHearingRange = true;
 
     /*
      * Leash section
