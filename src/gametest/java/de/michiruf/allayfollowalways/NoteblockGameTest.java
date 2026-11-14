@@ -36,6 +36,9 @@ public class NoteblockGameTest {
         var brain = holder.allay.getBrain();
         brain.setMemory(MemoryModuleType.LIKED_NOTEBLOCK_POSITION, GlobalPos.of(world.dimension(), noteblockPos));
         brain.eraseMemory(MemoryModuleType.LIKED_NOTEBLOCK_COOLDOWN_TICKS);
+        // Before 1.19.4, StayCloseToTarget (which looks up the deposit position) only starts without a walk target.
+        // Due to the movement speed of 0, a walk target set by a random stroll would never be reached nor cleared.
+        brain.eraseMemory(MemoryModuleType.WALK_TARGET);
 
         Teleport.teleport(holder.player,
                 new Vec3(holder.player.getX(), holder.player.getY() + 20, holder.player.getZ()),
