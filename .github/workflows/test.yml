@@ -1,6 +1,10 @@
 name: Test
 
-on: push
+on:
+  push:
+    # Tags are tested by the build workflow
+    branches:
+      - '**'
 
 jobs:
   test:
